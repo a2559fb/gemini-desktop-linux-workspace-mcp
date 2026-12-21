@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "workspace": {
+      "command": "/absolute/path/to/Gemini Linux/bin/workspace-mcp",
+      "args": [
+        "--root",
+        "/absolute/path/to/trusted-git-repository"
+      ],
+      "timeoutSeconds": 30
+    }
+  }
+}
